@@ -6,6 +6,11 @@ filebrowser.org
 
 <img src="https://raw.githubusercontent.com/filebrowser/filebrowser/master/frontend/public/img/logo.svg" width="30%" height="auto" alt="File Browser logo">
 
+## Status
+
+> [!CAUTION]
+> Upstream repo archived on Aug 31, 2026. Port expired on 2026-11-07.
+
 ## How to use this Makejail
 
 ### Standalone
